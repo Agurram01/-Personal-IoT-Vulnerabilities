@@ -1,0 +1,4 @@
+file,rows_raw,rows_kept,schema_ok,seconds,rows_per_sec
+Merged01.csv,712311,175467,True,6.6,107975
+Merged30.csv,695672,174608,True,6.08,114496
+Merged63.csv,428161,155396,True,3.27,130793

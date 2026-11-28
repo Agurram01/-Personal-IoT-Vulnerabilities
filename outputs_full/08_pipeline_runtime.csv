@@ -1,0 +1,6 @@
+stage,seconds
+ingest_and_quality,423.74
+stratified_split,4.39
+rebalance,2.81
+feature_reduction,2.7
+storage_benchmark,20.9

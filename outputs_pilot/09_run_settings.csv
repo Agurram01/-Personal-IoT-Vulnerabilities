@@ -1,0 +1,8 @@
+,value
+per_file_cap,10000
+max_files,all
+n_features_start,39
+train_max_per_class,100000
+train_min_per_class,50000
+corr_threshold,0.95
+rows_after_cleaning_and_cap,477787

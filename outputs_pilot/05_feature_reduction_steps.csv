@@ -1,0 +1,4 @@
+step,n_features,dropped
+start,39,
+after_variance_filter,39,
+after_correlation_filter,33,"syn_count, fin_count, rst_count, IPv, LLC, Tot size"

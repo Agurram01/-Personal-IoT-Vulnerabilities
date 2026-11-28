@@ -1,0 +1,9 @@
+Category,raw,nan_inf,duplicates,kept_after_clean,pct_removed
+Benign,42968,4,15,42949,0.04
+BruteForce,522,0,0,522,0.0
+DDoS,1327423,17,359479,967927,27.08
+DoS,315795,8,48345,267442,15.31
+Mirai,102440,8,183,102249,0.19
+Recon,27139,0,26,27113,0.1
+Spoofing,18872,0,483,18389,2.56
+Web,985,0,1,984,0.1

@@ -1,0 +1,9 @@
+Category,train_before,train_after,imbalance_ratio_before,imbalance_ratio_after,after_over_before
+Benign,23978,50000,7.8,2.0,2.09
+BruteForce,416,50000,452.3,2.0,120.19
+DDoS,188144,100000,1.0,1.0,0.53
+DoS,65786,65786,2.9,1.5,1.0
+Mirai,67008,67008,2.8,1.5,1.0
+Recon,21621,50000,8.7,2.0,2.31
+Spoofing,14494,50000,13.0,2.0,3.45
+Web,782,50000,240.6,2.0,63.94
